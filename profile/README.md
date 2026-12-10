@@ -10,7 +10,7 @@ OpenDataLoader is an open-source project for turning PDFs into data AI can use a
 
 | Product | What it does | Links |
 |---|---|---|
-| 📄 **OpenDataLoader PDF**<br>[![Benchmark #1 overall (0.907)](https://img.shields.io/badge/Benchmark-%231%20overall%20%280.907%29-brightgreen)](https://github.com/opendataloader-project/opendataloader-bench) | PDF parser for AI-ready data. #1 overall extraction accuracy (0.907) in hybrid mode. Convert PDFs to Markdown, JSON and HTML with layout, reading order and tables. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf) · [Docs](https://opendataloader.org/docs?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) · [Demo](https://opendataloader.org/demo?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
+| 📄 **OpenDataLoader PDF**<br><a href="https://trendshift.io/repositories/21917" target="_blank"><img src="https://trendshift.io/api/badge/repositories/21917" alt="OpenDataLoader PDF on Trendshift" width="180" height="40"/></a> | PDF parser for AI-ready data. Convert PDFs to Markdown, JSON and HTML with layout, reading order and tables. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf) · [Docs](https://opendataloader.org/docs?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) · [Demo](https://opendataloader.org/demo?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
 | ♿ **OpenDataLoader Accessure** | Auto-tag PDFs for accessibility, at scale. Built on OpenDataLoader PDF: open-source auto-tagging turns untagged PDFs into Tagged PDFs and Formatted HTML. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf-accessure) · [Website](https://opendataloader.org/accessibility?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
 
 💼 **OpenDataLoader Accessure Enterprise** (commercial) adds tools to review, check and validate every tag: validate with veraPDF and export PDF/UA-1 or PDF/UA-2, on your own servers. [Talk to Us](https://opendataloader.org/contact?ref=github&product=odl-accessibility&utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project)
@@ -33,7 +33,7 @@ OpenDataLoader is an open-source project for turning PDFs into data AI can use a
 - 🔗 **One Engine, Two Products**: Accessure is built on OpenDataLoader PDF. It uses OpenDataLoader PDF to read the structure of each page (layout, reading order and tables), then writes accessibility tags and builds Formatted HTML on top.
 - 🛡️ **Built on the Standard**: Accessure is developed with [Dual Lab](https://duallab.com), the team behind [veraPDF](https://verapdf.org), and follows the [PDF Association](https://pdfa.org)'s [Well-Tagged PDF](https://pdfa.org/resource/well-tagged-pdf/) specification.
 - ✅ **Review Every Tag** (💼 Commercial, OpenDataLoader Accessure Enterprise): Your team can review and check every auto-generated tag, correct it where needed, validate with veraPDF and export to PDF/UA-1 or PDF/UA-2.
-- 📊 **#1 in Benchmarks, Measured in the Open**: OpenDataLoader PDF in hybrid mode ranks #1 overall (0.907) across reading order, table and heading extraction accuracy. The benchmark, [opendataloader-bench](https://github.com/opendataloader-project/opendataloader-bench), is open source too.
+- 📊 **Benchmarked in the Open**: Extraction quality is measured with [opendataloader-bench](https://github.com/opendataloader-project/opendataloader-bench), and the benchmark is open source too.
 
 <br>
 
