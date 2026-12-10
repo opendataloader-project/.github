@@ -10,10 +10,10 @@ OpenDataLoader is an open-source project for turning PDFs into data AI can use a
 
 | Product | What it does | Links |
 |---|---|---|
-| 📄 **OpenDataLoader PDF** | PDF parser for AI-ready data. Convert PDFs to Markdown, JSON and HTML with layout, reading order and tables. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf) · [Docs](https://opendataloader.org/docs?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) · [Demo](https://opendataloader.org/demo?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
-| ♿ **OpenDataLoader Accessure** | Auto-tag PDFs for accessibility, at scale. Open-source auto-tagging turns untagged PDFs into Tagged PDFs and Formatted HTML. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf-accessure) · [Website](https://opendataloader.org/accessibility?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
+| 📄 **OpenDataLoader PDF**<br>[![Benchmark #1 overall (0.907)](https://img.shields.io/badge/Benchmark-%231%20overall%20%280.907%29-brightgreen)](https://github.com/opendataloader-project/opendataloader-bench) | PDF parser for AI-ready data. #1 overall extraction accuracy (0.907) in hybrid mode. Convert PDFs to Markdown, JSON and HTML with layout, reading order and tables. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf) · [Docs](https://opendataloader.org/docs?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) · [Demo](https://opendataloader.org/demo?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
+| ♿ **OpenDataLoader Accessure** | Auto-tag PDFs for accessibility, at scale. Built on OpenDataLoader PDF: open-source auto-tagging turns untagged PDFs into Tagged PDFs and Formatted HTML. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf-accessure) · [Website](https://opendataloader.org/accessibility?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
 
-💼 **OpenDataLoader Accessure Enterprise** adds tools to review, check and validate every tag: validate with veraPDF and export PDF/UA-1 or PDF/UA-2, on your own servers. [Talk to Us](https://opendataloader.org/contact?ref=github&product=odl-accessibility&utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project)
+💼 **OpenDataLoader Accessure Enterprise** (commercial) adds tools to review, check and validate every tag: validate with veraPDF and export PDF/UA-1 or PDF/UA-2, on your own servers. [Talk to Us](https://opendataloader.org/contact?ref=github&product=odl-accessibility&utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project)
 
 ### 🔌 Integrations
 
@@ -30,9 +30,10 @@ OpenDataLoader is an open-source project for turning PDFs into data AI can use a
 - 🧩 **Highly Flexible**: Provides a flexible architecture that can be easily integrated with various AI models and libraries.
 - 🔒 **Security** : Process your documents with the complete security of local execution. Your data stays on your machine, always. Build powerful, private AI-driven document workflows with peace of mind.
 - ♿ **Accessibility, Open Source**: Auto-tag untagged PDFs into Tagged PDFs under Apache 2.0. No proprietary SDK required.
+- 🔗 **One Engine, Two Products**: Accessure is built on OpenDataLoader PDF. It uses OpenDataLoader PDF to read the structure of each page (layout, reading order and tables), then writes accessibility tags and builds Formatted HTML on top.
 - 🛡️ **Built on the Standard**: Accessure is developed with [Dual Lab](https://duallab.com), the team behind [veraPDF](https://verapdf.org), and follows the [PDF Association](https://pdfa.org)'s [Well-Tagged PDF](https://pdfa.org/resource/well-tagged-pdf/) specification.
-- ✅ **Review Every Tag**: With Accessure Enterprise, your team can review and check every auto-generated tag, correct it where needed, validate with veraPDF and export to PDF/UA-1 or PDF/UA-2.
-- 📊 **Benchmarked in the Open**: Extraction quality is measured with [opendataloader-bench](https://github.com/opendataloader-project/opendataloader-bench), and the benchmark is open source too.
+- ✅ **Review Every Tag** (💼 Commercial, OpenDataLoader Accessure Enterprise): Your team can review and check every auto-generated tag, correct it where needed, validate with veraPDF and export to PDF/UA-1 or PDF/UA-2.
+- 📊 **#1 in Benchmarks, Measured in the Open**: OpenDataLoader PDF in hybrid mode ranks #1 overall (0.907) across reading order, table and heading extraction accuracy. The benchmark, [opendataloader-bench](https://github.com/opendataloader-project/opendataloader-bench), is open source too.
 
 <br>
 
@@ -41,11 +42,20 @@ OpenDataLoader is an open-source project for turning PDFs into data AI can use a
 We want to build this project together with the developer community. 
 OpenDataLoader can become even more powerful with your contributions and feedback.
 
+- ⭐ **Star** [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf) and [Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure) to follow new releases.
+- 🐛 **Report bugs and request features**: [OpenDataLoader PDF Issues](https://github.com/opendataloader-project/opendataloader-pdf/issues) · [Accessure Issues](https://github.com/opendataloader-project/opendataloader-pdf-accessure/issues)
+- 💬 **Ask questions and share ideas**: [OpenDataLoader PDF Discussions](https://github.com/opendataloader-project/opendataloader-pdf/discussions) · [Accessure Discussions](https://github.com/opendataloader-project/opendataloader-pdf-accessure/discussions)
+- 🛠️ **Contribute code**: read the contributing guide of [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/CONTRIBUTING.md) or [Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure/blob/main/CONTRIBUTING.md). Pull requests need the Contributor License Agreement (CLA) and a DCO sign-off (`git commit -s`).
+- 🔒 **Report a security issue** privately through [SECURITY.md](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/.github/SECURITY.md). Please do not open a public issue for it.
+
 <br>
 
 ## Hancom ❤️ Open Source
 
 The project was started by the OpenDataLoader team at [Hancom Inc.](https://www.hancom.com/?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project)
+OpenDataLoader Accessure is developed together with [Dual Lab](https://duallab.com), the team behind [veraPDF](https://verapdf.org).
+
+📮 For partnerships and Enterprise inquiries, [talk to us](https://opendataloader.org/contact?ref=github&utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) or email [open.dataloader@hancom.com](mailto:open.dataloader@hancom.com).
 
 <br>
 
