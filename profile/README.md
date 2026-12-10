@@ -27,15 +27,20 @@ OpenDataLoader is an open-source project for turning PDFs into data AI can use a
 
 ## 🚀 Why OpenDataLoader Project?
 
-- 🔍 **Powerful Data Extraction** · *OpenDataLoader PDF*: Accurately recognizes and extracts diverse data from PDF documents, including complex tables, text, and images.
-- 🤖 **AI-Powered** · *OpenDataLoader PDF*: Utilizes a combination of traditional rule-based methods and powerful AI models to overcome the limitations of existing models.
-- 🧩 **Highly Flexible** · *OpenDataLoader PDF*: Provides a flexible architecture that can be easily integrated with various AI models and libraries.
-- 🔒 **Security** · *OpenDataLoader PDF*: Process your documents with the complete security of local execution. Your data stays on your machine, always. Build powerful, private AI-driven document workflows with peace of mind.
-- 🆓 **Accessibility, Open Source** · *OpenDataLoader PDF Accessure*: Auto-tag untagged PDFs into Tagged PDFs under Apache 2.0. No proprietary SDK required.
-- 🔗 **Built on OpenDataLoader PDF** · *OpenDataLoader PDF Accessure*: Uses OpenDataLoader PDF to read the structure of each page (layout, reading order and tables), then writes accessibility tags and builds Formatted HTML on top.
-- 🛡️ **Built on the Standard** · *OpenDataLoader PDF Accessure*: Developed with [Dual Lab](https://duallab.com), the team behind [veraPDF](https://verapdf.org), and follows the [PDF Association](https://pdfa.org)'s [Well-Tagged PDF](https://pdfa.org/resource/well-tagged-pdf/) specification.
-- ✅ **Review Every Tag** · *💼 OpenDataLoader PDF Accessure Enterprise (commercial)*: Your team can review and check every auto-generated tag, correct it where needed, validate with veraPDF and export to PDF/UA-1 or PDF/UA-2.
-- 📊 **Benchmarked in the Open** · *OpenDataLoader PDF*: Extraction quality is measured with [opendataloader-bench](https://github.com/opendataloader-project/opendataloader-bench), and the benchmark is open source too.
+### 📄 OpenDataLoader PDF
+
+- 🔍 **Powerful Data Extraction**: Accurately recognizes and extracts diverse data from PDF documents, including complex tables, text, and images.
+- 🤖 **AI-Powered**: Utilizes a combination of traditional rule-based methods and powerful AI models to overcome the limitations of existing models.
+- 🧩 **Highly Flexible**: Provides a flexible architecture that can be easily integrated with various AI models and libraries.
+- 🔒 **Security** : Process your documents with the complete security of local execution. Your data stays on your machine, always. Build powerful, private AI-driven document workflows with peace of mind.
+- 📊 **Benchmarked in the Open**: Extraction quality is measured with [opendataloader-bench](https://github.com/opendataloader-project/opendataloader-bench), and the benchmark is open source too.
+
+### ♿ OpenDataLoader PDF Accessure
+
+- 🆓 **Accessibility, Open Source**: Auto-tag untagged PDFs into Tagged PDFs under Apache 2.0. No proprietary SDK required.
+- 🔗 **Built on OpenDataLoader PDF**: Uses OpenDataLoader PDF to read the structure of each page (layout, reading order and tables), then writes accessibility tags and builds Formatted HTML on top.
+- 🛡️ **Built on the Standard**: Developed with [Dual Lab](https://duallab.com), the team behind [veraPDF](https://verapdf.org), and follows the [PDF Association](https://pdfa.org)'s [Well-Tagged PDF](https://pdfa.org/resource/well-tagged-pdf/) specification.
+- ✅ **Review Every Tag** (💼 Commercial, OpenDataLoader PDF Accessure Enterprise): Your team can review and check every auto-generated tag, correct it where needed, validate with veraPDF and export to PDF/UA-1 or PDF/UA-2.
 
 <br>
 
