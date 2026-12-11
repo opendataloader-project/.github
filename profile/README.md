@@ -13,7 +13,7 @@ OpenDataLoader is an open-source project for turning PDFs into data AI can use a
 | Product | What it does | Links |
 |---|---|---|
 | 📄 **OpenDataLoader PDF** | PDF parser for AI-ready data. Convert PDFs to Markdown, JSON and HTML with layout, reading order and tables. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf) · [Docs](https://opendataloader.org/docs?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) · [Demo](https://opendataloader.org/demo?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
-| ♿ **OpenDataLoader PDF Accessure** | Auto-tag PDFs for accessibility, at scale. Built on OpenDataLoader PDF: open-source auto-tagging turns untagged PDFs into Tagged PDFs and Formatted HTML. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf-accessure) · [Website](https://opendataloader.org/accessibility?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
+| ♿ **OpenDataLoader PDF Accessure** | Auto-tag PDFs for accessibility, at scale. Built on OpenDataLoader PDF: open-source auto-tagging turns untagged PDFs into Tagged PDFs and PDF to Formatted HTML. | [Repository](https://github.com/opendataloader-project/opendataloader-pdf-accessure) · [Website](https://opendataloader.org/accessibility?utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project) |
 
 💼 **OpenDataLoader PDF Accessure Enterprise** (commercial) adds tools to review, check and validate every tag: validate with veraPDF and export PDF/UA-1 or PDF/UA-2, on your own servers. [Talk to Us](https://opendataloader.org/contact?ref=github&product=odl-accessibility&utm_source=github&utm_medium=readme&utm_campaign=opendataloader-project)
 
@@ -38,7 +38,7 @@ OpenDataLoader is an open-source project for turning PDFs into data AI can use a
 ### ♿ OpenDataLoader PDF Accessure
 
 - 🆓 **Accessibility, Open Source**: Auto-tag untagged PDFs into Tagged PDFs under Apache 2.0. No proprietary SDK required.
-- 🔗 **Built on OpenDataLoader PDF**: Uses OpenDataLoader PDF to read the structure of each page (layout, reading order and tables), then writes accessibility tags and builds Formatted HTML on top.
+- 🔗 **Built on OpenDataLoader PDF**: Uses OpenDataLoader PDF to read the structure of each page (layout, reading order and tables), then writes accessibility tags and builds PDF to Formatted HTML on top.
 - 🛡️ **Built on the Standard**: Developed with [Dual Lab](https://duallab.com), the team behind [veraPDF](https://verapdf.org), and follows the [PDF Association](https://pdfa.org)'s [Well-Tagged PDF](https://pdfa.org/resource/well-tagged-pdf/) specification.
 - ✅ **Review Every Tag** (💼 Commercial, OpenDataLoader PDF Accessure Enterprise): Your team can review and check every auto-generated tag, correct it where needed, validate with veraPDF and export to PDF/UA-1 or PDF/UA-2.
 
